@@ -1,0 +1,12 @@
+{
+  "factory_closures": [
+    {
+      "name": "End of Year Closure 2025/2026",
+      "start_date": "2025-12-13",
+      "end_date": "2026-01-04",
+      "reason": "Annual factory closure - Christmas and New Year",
+      "type": "closure"
+    }
+  ],
+  "_comment": "This file defines factory closures that override table-workdays.csv (which is synced from SFTP). Add new closures here as needed. Dates should be in YYYY-MM-DD format."
+}

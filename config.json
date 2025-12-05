@@ -1,0 +1,44 @@
+{
+  "reference": {
+    "master_data": [
+      "debtors_master_file_listing.csv",
+      "raw_materials.csv",
+      "style_master_listing.csv"
+    ],
+    "lookup_tables": [
+      "table-floor.csv",
+      "table-status.csv",
+      "table-workdays.csv"
+    ]
+  },
+  "operations": {
+    "current": [
+      "orders.csv",
+      "cutsheet.csv",
+      "tracking.csv",
+      "quotations.csv",
+      "po_fabrics.csv"
+    ],
+    "history": [
+      "consumption.csv",
+      "yearly_consumption.csv",
+      "yearly_orders.csv",
+      "yearly_recuts.csv",
+      "yearly_po_history.csv"
+    ]
+  },
+  "finance": {
+    "costing": [
+      "yearly_bills_of_material.csv"
+    ],
+    "invoices_and_debtors": [
+      "yearly_invoices.csv"
+    ],
+    "gl": [
+      "yearly_gl_expenses.csv"
+    ]
+  },
+  "misc": [
+    "some.zip"
+  ]
+}
